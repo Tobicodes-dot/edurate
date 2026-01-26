@@ -32,7 +32,7 @@ $user_id = $_SESSION['id'];
                         <!-- Stats Grid -->
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                             <!-- Stat Card 1 -->
-                            <div class="bg-gradient-to-br from-[#c4372ffd] to-[#e65a50] rounded-2xl p-6 text-white shadow-lg shadow-red-200 transform hover:scale-[1.02] transition-transform">
+                            <div class="bg-linear-to-br from-[#c4372ffd] to-[#e65a50] rounded-2xl p-6 text-white shadow-lg shadow-red-200 transform hover:scale-[1.02] transition-transform">
                                 <div class="flex items-center gap-4">
                                     <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center backdrop-blur-sm">
                                         <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
