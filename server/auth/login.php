@@ -19,9 +19,13 @@ try{
             $_SESSION['id'] = $user['id'];
             $_SESSION['name'] = $user['name'];
             $_SESSION['email'] = $user['email'];
-            header("Location: ../../public/dashboard/index.html");
+            header("Location: ../../public/dashboard/index.php");
             exit();
+        }else{
+            echo "Invalid password";
         }
+    }else{
+        echo "User not found";
     }
     
 } catch(PDOException $e){

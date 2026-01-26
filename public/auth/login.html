@@ -7,21 +7,30 @@
     <link rel="stylesheet" href="../assets/css/output.css">
 </head>
 <body>
-    <div class="">
-        <div class="">
+    <section class="min-h-screen flex items-center justify-center px-6">
+        <div class="w-full max-w-md">
+            <div class="mb-12 text-center">
+                <div class="flex justify-center items-center gap-2 mb-4">
+                    <div class="logo-container"></div>
+                    <span class="text-2xl font-medium text-[#444444]">Edu-<span class="text-[#c4372ffd]">Rate</span></span>
+                </div>
+                <h1 class="text-3xl font-medium text-[#444444]">
+                    Login to your account
+                </h1>
+            </div>
             <form action="../../server/auth/login.php" method="post">
-                <h1>Login to your account</h1>
-                <div class="">
-                    <label for="email">Email</label>
-                    <input type="email" name="email" id="email" placeholder="Enter your email">
+                <div class="mb-4">
+                    <input type="email" name="email" id="email" placeholder="Enter your email" class="w-full px-4 py-3 border rounded-lg focus:border-[#0A1A3A] focus:outline-none">
                 </div>
-                <div class="">
-                    <label for="password">Password</label>
-                    <input type="password" name="password" id="password" placeholder="Enter your password">
+                <div class="mb-4">
+                    <input type="password" name="password" id="password" placeholder="Enter your password" class="w-full px-4 py-3 border rounded-lg focus:border-[#0A1A3A] focus:outline-none">
                 </div>
-                <button type="submit">Login</button>
+                <button type="submit" class="mt-4 w-full py-3 rounded-full bg-[#c4372ffd] text-white font-medium">Login</button>
+                <div class="text-center mt-4 text-[#444444]">
+                    Don't have an account? <a href="./register.html" class="hover:underline font-medium">Register here</a>
+                </div>
             </form>
         </div>
-    </div>
+    </section>
 </body>
 </html>
