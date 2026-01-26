@@ -8,7 +8,7 @@ if(!isset($_SESSION['id'])){
 
 $user_id = $_SESSION['id'];
 ?>
-<aside class="w-70 h-screen fixed left-0 top-0 flex flex-col bg-[#c4372ffd] text-white shadow-xl z-50 font-sans">
+<aside class="w-70 h-screen fixed left-0 top-0 flex flex-col bg-[#c4372ffd] text-white font-sans">
 
   <!-- Logo -->
   <div class="px-8 py-8 flex items-center gap-3">
@@ -24,11 +24,11 @@ $user_id = $_SESSION['id'];
     <!-- Dashboard (Active State Example) -->
     <a href="../dashboard/index.php"
        class="flex items-center gap-4 px-6 py-4 rounded-full transition-all duration-200 group
-              bg-white text-[#c4372ffd] shadow-md transform scale-105">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              hover:bg-white/10 hover:translate-x-1">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 opacity-80 group-hover:opacity-100" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
         <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
       </svg>
-      <span class="font-bold text-lg">Dashboard</span>
+      <span class="font-medium text-lg opacity-90 group-hover:opacity-100">Dashboard</span>
     </a>
 
     <a href="../dashboard/courses.php"
@@ -40,7 +40,7 @@ $user_id = $_SESSION['id'];
         <span class="font-medium text-lg opacity-90 group-hover:opacity-100">Courses</span>
     </a>
 
-    <a href="../dashboard/my_reviews.php"
+    <a href="../dashboard/my-reviews.php"
        class="flex items-center gap-4 px-6 py-4 rounded-full transition-all duration-200 group
               hover:bg-white/10 hover:translate-x-1">
       <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 opacity-80 group-hover:opacity-100" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -49,7 +49,7 @@ $user_id = $_SESSION['id'];
       <span class="font-medium text-lg opacity-90 group-hover:opacity-100">My Reviews</span>
     </a>
 
-    <a href="../dashboard/submit_review.php"
+    <a href="../dashboard/feedback.php"
        class="flex items-center gap-4 px-6 py-4 rounded-full transition-all duration-200 group
               hover:bg-white/10 hover:translate-x-1">
       <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 opacity-80 group-hover:opacity-100" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -92,4 +92,6 @@ $user_id = $_SESSION['id'];
       <span class="font-bold text-lg">Logout</span>
     </a>
   </div>
+
 </aside>
+<script src="../assets/js/sidebar.js"></script>
